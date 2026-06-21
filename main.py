@@ -3,7 +3,7 @@
 # קובץ ראשי
 # גרסה 3.0 - אינטראקטיבי
 
-from advanced import power, square_root
+from advanced import power, square_root,factorial
 from operations import add, divide, multiply, subtract
 from ui import get_number, show_menu
 
@@ -37,6 +37,8 @@ while True:
     elif choice == "6":
         num = get_number("הכנס מספר: ")
         print(f"תוצאה: {square_root(num)}")
-
+    elif choice == "7":
+        num = get_number("הכנס מספר: ")
+        print(f"תוצאה: {factorial(num)}")
     else:
         print("אפשרות לא חוקית, נא לבחור שוב מהתפריט.")
