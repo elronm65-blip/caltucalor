@@ -24,3 +24,19 @@ def find_min(numbers):
     if not numbers:
         return None
     return min(numbers)
+
+
+def calculate_median(numbers):
+    if not numbers:
+        return None
+
+    sorted_numbers = sorted(numbers)
+    n = len(sorted_numbers)
+    mid = n // 2
+
+    if n % 2 != 0:
+        return sorted_numbers[mid]
+    else:
+        return (sorted_numbers[mid - 1] + sorted_numbers[mid]) / 2
+
+

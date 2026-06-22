@@ -2,7 +2,7 @@
 
 # קובץ ראשי
 # גרסה 3.0 - אינטראקטיבי
-
+from stats import calculate_median
 from advanced import power, square_root,factorial
 from operations import add, divide, multiply, subtract
 from ui import get_number, show_menu
@@ -40,5 +40,10 @@ while True:
     elif choice == "7":
         num = get_number("הכנס מספר: ")
         print(f"תוצאה: {factorial(num)}")
+    elif choice == "8"
+        user_input = input("הכנס רשימה של מספרים עם פסיקים בין מספר למספר")
+        numbers_list = [float(x.strip()) for x in user_input.split(",") if x.strip()]
+        print(f"{calculate_median(numbers_list)}median of numbers")
+
     else:
         print("אפשרות לא חוקית, נא לבחור שוב מהתפריט.")
